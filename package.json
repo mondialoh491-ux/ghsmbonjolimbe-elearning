@@ -1,0 +1,16 @@
+{
+  "name": "ghs-mbonjo-cs-platform",
+  "version": "1.0.0",
+  "description": "GHS Mbonjo Limbe CS e-Learning Platform with persistent tracking",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.3",
+    "cors": "^2.8.6",
+    "express": "^4.22.1",
+    "ua-parser-js": "^1.0.41"
+  }
+}
